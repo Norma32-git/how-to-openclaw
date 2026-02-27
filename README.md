@@ -145,5 +145,11 @@ openclaw gateway restart
 openclaw dashboard
 ```
 
+或者直接在浏览器中输入地址开启WebUI
+
+```
+http://127.0.0.1:18789/
+```
+
 ---
 
