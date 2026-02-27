@@ -142,7 +142,7 @@ openclaw gateway restart
 核心网关服务开启完成之后，运行如下的命令开启WebUI
 
 ```
-openclaw gateway status
+openclaw dashboard
 ```
 
 ---
